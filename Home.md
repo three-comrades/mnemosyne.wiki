@@ -1,5 +1,6 @@
 Just tracking some ideas:
 
+- flake8
 - add automatic coverage computation
 - add script tests
 - ?Put static parts of the website in a repository on Github?
