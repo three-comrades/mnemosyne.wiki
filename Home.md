@@ -1,5 +1,7 @@
 Just tracking some ideas:
 
+- add automatic coverage computation
+- add script tests
 - ?Put static parts of the website in a repository on Github?
 - Plugins: check their compatibility and move broken plugins to an archive.
 - README.md: maybe create a gif for the features 
