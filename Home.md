@@ -1,5 +1,6 @@
 Just tracking some ideas:
 
+- testing: learn about nose, nose2, tox, py.test
 - flake8
 - add automatic coverage computation
 - add script tests
