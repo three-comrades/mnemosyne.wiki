@@ -2,7 +2,7 @@ Just tracking some ideas:
 
 - testing: learn about nose, nose2, tox, py.test
 - flake8
-- add automatic coverage computation
+- ~~add automatic coverage computation~~
 - add script tests
 - ?Put static parts of the website in a repository on Github?
 - Plugins: check their compatibility and move broken plugins to an archive.
