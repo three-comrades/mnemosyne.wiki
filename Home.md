@@ -1,6 +1,8 @@
 Just tracking some ideas:
 
-- testing: learn about nose, nose2, tox, py.test
+- mark hard card
+- skip cards: next card (just cycles through the currently scheduled or unlearnt cards), and `disable` tag
+- testing: learn about nose, nose2, tox, py.test (probably py.test, tox is sth different.)
 - flake8
 - check all catch-all exceptions
 - get rid of os.chwd calls
