@@ -1,6 +1,8 @@
 Just tracking some ideas:
 
 - mark hard card
+- spawn editor to edit card
+- support markdown
 - skip cards: next card (just cycles through the currently scheduled or unlearnt cards), and `disable` tag that acts exactly as when deactivating a card.
 - testing: learn about nose, nose2, tox, py.test (probably py.test, tox is sth different.)
 - flake8
