@@ -1,7 +1,7 @@
 Just tracking some ideas:
 
 - mark hard card
-- skip cards: next card (just cycles through the currently scheduled or unlearnt cards), and `disable` tag
+- skip cards: next card (just cycles through the currently scheduled or unlearnt cards), and `disable` tag that acts exactly as when deactivating a card.
 - testing: learn about nose, nose2, tox, py.test (probably py.test, tox is sth different.)
 - flake8
 - check all catch-all exceptions
