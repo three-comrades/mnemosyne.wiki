@@ -1,5 +1,6 @@
 Just tracking some ideas:
 
+- disable showing sister cards in the card browser
 - mark hard cards
 - editor: tables and other formatting - styles?
 - spawn editor to edit card
