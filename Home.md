@@ -1,7 +1,7 @@
 Just tracking some ideas:
 
-- mark hard card
-- editor: tables and other formatting
+- mark hard cards
+- editor: tables and other formatting - styles?
 - spawn editor to edit card
 - support markdown
 - skip cards: next card (just cycles through the currently scheduled or unlearnt cards), and `disable` tag that acts exactly as when deactivating a card.
