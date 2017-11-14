@@ -1,5 +1,6 @@
 Just tracking some ideas:
 
+- Button to copy stacktrace to clipboard
 - disable showing sister cards in the card browser
 - mark hard cards
 - editor: tables and other formatting - styles?
