@@ -18,6 +18,3 @@ Just tracking some ideas:
 - Make it easier to create cards:
   - Create card in favorite editor? Maybe as json? If so, we need a validator/scheme
   - Copy images into text field
-
-#. test
-#. testtest
